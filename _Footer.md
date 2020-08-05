@@ -1,3 +1,5 @@
+1. HTTP Task:
+Each case represents different scenario on `BNRouter`
 
 ```swift
 /// Task for the request
